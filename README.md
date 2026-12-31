@@ -5,7 +5,9 @@
 Figma로 디자인한 화면을 React로 직접 구현하고, 반응형과 사용자 흐름까지 고민합니다.
 디자인과 개발 사이에서 소통할 수 있는 디자이너가 되기 위해 웹 개발과 AI를 함께 공부하고 있습니다.
 
-📮 Email : yedam.mailbox@gmail.com · 🎨 Portfolio : 
+📮 Email : yedam.mailbox@gmail.com 
+<br>
+🎨 Portfolio : 
 
 <br>
 
